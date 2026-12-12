@@ -1,0 +1,11 @@
+﻿bin/
+obj/
+.vs/
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.user
+*.suo
+/index.html
+/main.js
